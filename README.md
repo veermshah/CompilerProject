@@ -2,7 +2,7 @@
 
 This repository contains a small compiler front-end for the UTD language. It implements the typical compiler phases needed for parsing and semantic analysis: a lexer (JFlex), a parser (CUP), AST node definitions, scoped symbol tables, and a type-checking/semantic analysis pass. The project includes a set of test programs and expected outputs to exercise the type checker.
 
-Key components
+## Key components
 
 - `tokens.jflex` — lexer specification (JFlex)
 - `grammar.cup` — parser grammar (CUP)
@@ -11,20 +11,22 @@ Key components
 - `SemanticContext.java`, `SymbolTable.java`, `TypeInfo.java`, `SemanticException.java` — semantic analysis and type system
 - `TypeCheckingTest.java`, `LexerTest.java`, `ScannerTest.java` — test drivers
 
-Build & usage
+## Build and run
 
-The project uses a `Makefile` to regenerate lexer/parser sources and to compile/run tests. You will need a Java JDK and the JFlex/CUP jars referenced by the build.
-
-Common targets:
+You need a Java JDK. The JFlex and CUP jars are in the repo, so there is nothing else to install.
 
 ```
-make all   # generate sources and compile
-make run   # run the default type-checker driver
+make all                                         # generate the lexer and parser, then compile
+make run                                         # type-check example3In.txt
+make run RUN_INPUT=p3tests/p3tests/badDec.as RUN_OUTPUT=badDec-output.txt   # type-check any program
+make clean
 ```
 
-Tests
+`make run` prints the program and the type checker's output, and writes the output to `RUN_OUTPUT`. For inputs that don't end in `.txt`, always set `RUN_OUTPUT`, or the output overwrites the input file.
 
-- Test inputs are in `p3tests/p3tests/`.
+## Tests
+
+- Test programs are in `p3tests/p3tests/`.
 - Expected outputs are in `p3tests-results/`.
 
-This README provides a high-level overview. See the source files and the `Makefile` for build details and specific commands.
+[Project page](https://www.veermickey.com/projects/utdlang/)

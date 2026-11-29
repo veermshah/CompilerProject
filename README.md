@@ -18,11 +18,11 @@ You need a Java JDK. The JFlex and CUP jars are in the repo, so there is nothing
 ```
 make all                                         # generate the lexer and parser, then compile
 make run                                         # type-check example3In.txt
-make run RUN_INPUT=p3tests/p3tests/badDec.as     # type-check any program
+make run RUN_INPUT=p3tests/p3tests/badDec.as RUN_OUTPUT=badDec-output.txt   # type-check any program
 make clean
 ```
 
-`make run` prints the program and the type checker's output, and writes the output next to the input file.
+`make run` prints the program and the type checker's output, and writes the output to `RUN_OUTPUT`. For inputs that don't end in `.txt`, always set `RUN_OUTPUT`, or the output overwrites the input file.
 
 ## Tests
 

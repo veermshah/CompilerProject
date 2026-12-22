@@ -1,5 +1,9 @@
 # UTDLang Compiler Project
 
+[![UTDLang Compiler Project demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 23-second demo](media/demo.mp4)
+
 This repository contains a small compiler front-end for the UTD language. It implements the typical compiler phases needed for parsing and semantic analysis: a lexer (JFlex), a parser (CUP), AST node definitions, scoped symbol tables, and a type-checking/semantic analysis pass. The project includes a set of test programs and expected outputs to exercise the type checker.
 
 ## Key components
@@ -29,4 +33,4 @@ make clean
 - Test programs are in `p3tests/p3tests/`.
 - Expected outputs are in `p3tests-results/`.
 
-[Project page](https://www.veermickey.com/projects/utdlang/)
+[Project page](https://www.veermshah.com/projects/utdlang/)

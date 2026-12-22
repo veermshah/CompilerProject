@@ -33,4 +33,4 @@ make clean
 - Test programs are in `p3tests/p3tests/`.
 - Expected outputs are in `p3tests-results/`.
 
-[Project page](https://www.veermickey.com/projects/utdlang/)
+[Project page](https://www.veermshah.com/projects/utdlang/)
